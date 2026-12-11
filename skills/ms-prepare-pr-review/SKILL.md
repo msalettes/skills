@@ -1,6 +1,6 @@
 ---
 name: ms-prepare-pr-review
-description: "Use this skill when a user provides a GitHub pull request URL and asks to prepare, understand or facilitate its code review. Analyze the PR diff and description to reconstruct intent, entry points, execution flow, dependencies and risk radius, then provide a review plan and verifiable questions. It is especially relevant for front-end, TypeScript, React or Vue PRs, and for PRs generated or heavily assisted by AI."
+description: "Use this skill when a user provides a GitHub pull request URL and asks to prepare, understand or facilitate its code review. Analyze the PR diff and description to reconstruct intent, entry points, execution flow, dependencies and risk radius, then provide a review plan and verifiable questions. It is especially relevant for front-end, TypeScript, React, and for PRs generated or heavily assisted by AI."
 disable-model-invocation: true
 ---
 
